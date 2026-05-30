@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+chroma_data/
+bm25_index.pkl
+eval/report.json
+*.log
+test_agent.py

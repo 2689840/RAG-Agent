@@ -1,0 +1,8 @@
+__pycache__
+*.pyc
+*.log
+.env
+chroma_data
+bm25_index.pkl
+eval/report.json
+.git

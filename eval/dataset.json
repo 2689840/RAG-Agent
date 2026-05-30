@@ -1,0 +1,102 @@
+[
+  {
+    "question": "什么是RAG？",
+    "relevant_sources": ["RAG技术详解.md"],
+    "expected_keywords": ["检索", "增强", "生成"]
+  },
+  {
+    "question": "RAG为什么需要？大语言模型有什么局限性？",
+    "relevant_sources": ["RAG技术详解.md"],
+    "expected_keywords": ["幻觉", "截止日期", "知识"]
+  },
+  {
+    "question": "文档分块有哪些策略？",
+    "relevant_sources": ["RAG技术详解.md"],
+    "expected_keywords": ["递归", "固定大小", "语义"]
+  },
+  {
+    "question": "什么是RRF融合算法？",
+    "relevant_sources": ["RAG技术详解.md"],
+    "expected_keywords": ["倒数排名", "融合", "排名"]
+  },
+  {
+    "question": "BM25和向量检索有什么区别？",
+    "relevant_sources": ["RAG技术详解.md"],
+    "expected_keywords": ["关键词", "语义", "词频"]
+  },
+  {
+    "question": "什么是混合检索？",
+    "relevant_sources": ["RAG技术详解.md"],
+    "expected_keywords": ["向量", "BM25", "融合"]
+  },
+  {
+    "question": "Reranker重排序是什么？",
+    "relevant_sources": ["RAG技术详解.md"],
+    "expected_keywords": ["交叉编码器", "精排", "相关性"]
+  },
+  {
+    "question": "RAG系统有哪些评估指标？",
+    "relevant_sources": ["RAG技术详解.md"],
+    "expected_keywords": ["Recall", "MRR", "忠实度"]
+  },
+  {
+    "question": "什么是Transformer？",
+    "relevant_sources": ["transformer入门.md"],
+    "expected_keywords": ["注意力", "2017", "Google"]
+  },
+  {
+    "question": "自注意力机制是怎么工作的？",
+    "relevant_sources": ["transformer入门.md"],
+    "expected_keywords": ["Query", "Key", "Value"]
+  },
+  {
+    "question": "什么是多头注意力？",
+    "relevant_sources": ["transformer入门.md"],
+    "expected_keywords": ["并行", "头", "拼接"]
+  },
+  {
+    "question": "Transformer为什么需要位置编码？",
+    "relevant_sources": ["transformer入门.md"],
+    "expected_keywords": ["位置", "正弦", "余弦"]
+  },
+  {
+    "question": "BERT和GPT的架构区别是什么？",
+    "relevant_sources": ["transformer入门.md"],
+    "expected_keywords": ["编码器", "解码器"]
+  },
+  {
+    "question": "NumPy是什么？有什么核心功能？",
+    "relevant_sources": ["Python常用库.md"],
+    "expected_keywords": ["数组", "科学计算", "ndarray"]
+  },
+  {
+    "question": "FastAPI有什么特点？",
+    "relevant_sources": ["Python常用库.md"],
+    "expected_keywords": ["高性能", "异步", "Pydantic"]
+  },
+  {
+    "question": "PyTorch和TensorFlow有什么区别？",
+    "relevant_sources": ["Python常用库.md"],
+    "expected_keywords": ["动态", "计算图", "Meta", "Google"]
+  },
+  {
+    "question": "jieba分词有几种模式？",
+    "relevant_sources": ["Python常用库.md"],
+    "expected_keywords": ["精确", "全模式", "搜索引擎"]
+  },
+  {
+    "question": "Pandas的核心数据结构是什么？",
+    "relevant_sources": ["Python常用库.md"],
+    "expected_keywords": ["DataFrame", "Series"]
+  },
+  {
+    "question": "Transformer相比RNN有什么优势？",
+    "relevant_sources": ["transformer入门.md"],
+    "expected_keywords": ["并行", "长距离", "可扩展"]
+  },
+  {
+    "question": "什么是残差连接和层归一化？",
+    "relevant_sources": ["transformer入门.md"],
+    "expected_keywords": ["梯度", "LayerNorm", "残差"]
+  }
+]
